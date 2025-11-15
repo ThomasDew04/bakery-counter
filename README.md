@@ -1,73 +1,87 @@
-# React + TypeScript + Vite
+# 🥐 Bakkerij Teller - Synced Version
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A beautiful glassmorphic bakery counter app that syncs between devices on your local network!
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- 🔄 **Real-time sync** between PC and phone
+- 💎 Glassmorphic design
+- 📱 Fully responsive
+- 💾 Data persisted to file
+- 🌐 Works on local network
 
-## React Compiler
+## 🚀 How to Use
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Step 1: Start the app
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run dev:full
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+This will start both the backend server (port 3001) and frontend (port 5173).
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Alternatively, you can run them separately:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+# Terminal 1
+npm run server
+
+# Terminal 2
+npm run dev
 ```
+
+### Step 2: Find your PC's IP address
+
+**On Windows (PowerShell):**
+```powershell
+ipconfig
+```
+
+Look for "IPv4 Address" under your WiFi/Ethernet adapter (e.g., `192.168.1.100`)
+
+### Step 3: Access from your phone
+
+Make sure your phone is on the **same WiFi network** as your PC.
+
+Then open your phone's browser and go to:
+```
+http://[YOUR-PC-IP]:5173
+```
+
+For example: `http://192.168.1.100:5173`
+
+### Step 4: Use the app!
+
+Any changes you make on your phone will sync to your PC (and vice versa) within 2 seconds! 🎉
+
+## 📡 How it Works
+
+- Backend server runs on port **3001** (saves data to `bakery-data.json`)
+- Frontend runs on port **5173** (Vite dev server)
+- App polls server every 2 seconds for updates
+- Status indicator shows if you're connected (🟢 Online / 🔴 Offline)
+
+## 🔥 Tips
+
+- Keep both terminal windows open while using the app
+- The status indicator will turn green when connected to the server
+- Data is saved in `bakery-data.json` - you can check this file to see the data
+- If the server crashes, just restart it with `npm run server`
+
+## 🛠️ Troubleshooting
+
+**Can't connect from phone?**
+- Make sure both devices are on the same WiFi
+- Check your PC's firewall settings (allow port 3001 and 5173)
+- Verify the IP address is correct
+
+**Status shows offline?**
+- Make sure the server is running (`npm run server`)
+- Check if port 3001 is not blocked by firewall
+
+## 📦 Data File
+
+All counter data is saved in `bakery-data.json` in the project root. You can:
+- Backup this file
+- Edit it manually
+- Share it with others
