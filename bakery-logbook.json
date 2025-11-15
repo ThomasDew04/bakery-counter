@@ -1,0 +1,53 @@
+{
+  "2025-11-15": {
+    "date": "15-11-2025",
+    "timestamp": "15-11-2025, 14:26:01",
+    "items": [
+      {
+        "name": "🥐 Croissants",
+        "count": 5
+      },
+      {
+        "name": "🧈 Boterkoeken",
+        "count": 2
+      },
+      {
+        "name": "🍪 Chocoladekoeken",
+        "count": 12
+      },
+      {
+        "name": "🍞 Brood",
+        "count": 0
+      },
+      {
+        "name": "🍩 Donuts",
+        "count": 0
+      },
+      {
+        "name": "🧁 Muffins",
+        "count": 0
+      },
+      {
+        "name": "🍪 Koekjes",
+        "count": 0
+      },
+      {
+        "name": "🎂 Taart",
+        "count": 0
+      },
+      {
+        "name": "🥖 Stokbrood",
+        "count": 2
+      },
+      {
+        "name": "🥪 Sandwiches",
+        "count": 3
+      },
+      {
+        "name": "🫓 Pistolets",
+        "count": 3
+      }
+    ],
+    "total": 27
+  }
+}

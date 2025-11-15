@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "id": "croissants",
+      "name": "🥐 Croissants",
+      "count": 5
+    },
+    {
+      "id": "butterCookies",
+      "name": "🧈 Boterkoeken",
+      "count": 2
+    },
+    {
+      "id": "chocolateCookies",
+      "name": "🍪 Chocoladekoeken",
+      "count": 12
+    },
+    {
+      "id": "bread",
+      "name": "🍞 Brood",
+      "count": 0
+    },
+    {
+      "id": "donuts",
+      "name": "🍩 Donuts",
+      "count": 0
+    },
+    {
+      "id": "muffins",
+      "name": "🧁 Muffins",
+      "count": 0
+    },
+    {
+      "id": "cookies",
+      "name": "🍪 Koekjes",
+      "count": 0
+    },
+    {
+      "id": "cake",
+      "name": "🎂 Taart",
+      "count": 0
+    },
+    {
+      "id": "baguette",
+      "name": "🥖 Stokbrood",
+      "count": 2
+    },
+    {
+      "id": "sandwich",
+      "name": "🥪 Sandwiches",
+      "count": 3
+    },
+    {
+      "id": "pistolets",
+      "name": "🫓 Pistolets",
+      "count": 3
+    }
+  ],
+  "lastUpdated": 1763212903180
+}
